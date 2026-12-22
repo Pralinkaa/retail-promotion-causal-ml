@@ -1,0 +1,3 @@
+specification,estimated_effect,roc_auc
+Behavioral controls,50.72894041316984,0.9799214947941073
+Behavioral + demographic controls,47.67386335547735,0.9799115424900001
